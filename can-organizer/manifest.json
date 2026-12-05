@@ -1,0 +1,38 @@
+{
+  "slug": "can-organizer",
+  "region": "us",
+  "params": {
+    "width": 420,
+    "depth": 330,
+    "tiers": 3
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 3236,
+        "usdz": 7025
+      },
+      "sizeMeters": [
+        0.42,
+        0.51,
+        0.33
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 3236,
+        "usdz": 7025
+      },
+      "sizeMeters": [
+        0.42,
+        0.51,
+        0.33
+      ]
+    }
+  }
+}

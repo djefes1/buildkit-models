@@ -1,0 +1,37 @@
+{
+  "slug": "potting-tray",
+  "region": "us",
+  "params": {
+    "width": 600,
+    "depth": 450
+  },
+  "placement": "floor",
+  "variants": {
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 2000,
+        "usdz": 3482
+      },
+      "sizeMeters": [
+        0.6,
+        0.198,
+        0.45
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2000,
+        "usdz": 3475
+      },
+      "sizeMeters": [
+        0.6,
+        0.198,
+        0.45
+      ]
+    }
+  }
+}

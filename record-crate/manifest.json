@@ -1,0 +1,36 @@
+{
+  "slug": "record-crate",
+  "region": "us",
+  "params": {
+    "length": 500
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 1992,
+        "usdz": 3471
+      },
+      "sizeMeters": [
+        0.5,
+        0.32,
+        0.37
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 1992,
+        "usdz": 3464
+      },
+      "sizeMeters": [
+        0.5,
+        0.32,
+        0.37
+      ]
+    }
+  }
+}

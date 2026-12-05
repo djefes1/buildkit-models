@@ -1,0 +1,37 @@
+{
+  "slug": "tool-tote",
+  "region": "us",
+  "params": {
+    "length": 560,
+    "height": 300
+  },
+  "placement": "floor",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2544,
+        "usdz": 4940
+      },
+      "sizeMeters": [
+        0.56,
+        0.3,
+        0.178
+      ]
+    },
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 2544,
+        "usdz": 4952
+      },
+      "sizeMeters": [
+        0.56,
+        0.3,
+        0.178
+      ]
+    }
+  }
+}

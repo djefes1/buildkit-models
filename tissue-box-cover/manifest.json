@@ -1,0 +1,38 @@
+{
+  "slug": "tissue-box-cover",
+  "region": "us",
+  "params": {
+    "length": 120,
+    "width": 120,
+    "height": 140
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 1992,
+        "usdz": 3501
+      },
+      "sizeMeters": [
+        0.144,
+        0.152,
+        0.144
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 1992,
+        "usdz": 3501
+      },
+      "sizeMeters": [
+        0.144,
+        0.152,
+        0.144
+      ]
+    }
+  }
+}

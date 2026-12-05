@@ -1,0 +1,36 @@
+{
+  "slug": "candle-block",
+  "region": "us",
+  "params": {
+    "lights": 5
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 2144,
+        "usdz": 3475
+      },
+      "sizeMeters": [
+        0.4,
+        0.057,
+        0.089
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2144,
+        "usdz": 3467
+      },
+      "sizeMeters": [
+        0.4,
+        0.057,
+        0.089
+      ]
+    }
+  }
+}

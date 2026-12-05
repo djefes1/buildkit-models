@@ -1,0 +1,37 @@
+{
+  "slug": "garden-bench",
+  "region": "us",
+  "params": {
+    "length": 1500,
+    "height": 450
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 3436,
+        "usdz": 11318
+      },
+      "sizeMeters": [
+        1.5,
+        0.85,
+        0.574
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 3436,
+        "usdz": 11295
+      },
+      "sizeMeters": [
+        1.5,
+        0.85,
+        0.574
+      ]
+    }
+  }
+}

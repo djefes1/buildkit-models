@@ -1,0 +1,37 @@
+{
+  "slug": "spice-rack",
+  "region": "us",
+  "params": {
+    "width": 450,
+    "tiers": 3
+  },
+  "placement": "wall",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 3020,
+        "usdz": 7586
+      },
+      "sizeMeters": [
+        0.45,
+        0.657,
+        0.089
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 3020,
+        "usdz": 7603
+      },
+      "sizeMeters": [
+        0.45,
+        0.657,
+        0.089
+      ]
+    }
+  }
+}

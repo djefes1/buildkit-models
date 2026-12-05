@@ -1,0 +1,38 @@
+{
+  "slug": "rolling-lumber-cart",
+  "region": "us",
+  "params": {
+    "length": 1100,
+    "height": 1250,
+    "caster_h": 95
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 3180,
+        "usdz": 9244
+      },
+      "sizeMeters": [
+        1.1,
+        1.155,
+        0.6
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 3180,
+        "usdz": 9225
+      },
+      "sizeMeters": [
+        1.1,
+        1.155,
+        0.6
+      ]
+    }
+  }
+}

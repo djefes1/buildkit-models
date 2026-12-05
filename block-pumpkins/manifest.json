@@ -1,0 +1,36 @@
+{
+  "slug": "block-pumpkins",
+  "region": "us",
+  "params": {
+    "tallest": 260
+  },
+  "placement": "floor",
+  "variants": {
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 4208,
+        "usdz": 14818
+      },
+      "sizeMeters": [
+        0.654,
+        0.26,
+        0.267
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 4208,
+        "usdz": 14788
+      },
+      "sizeMeters": [
+        0.654,
+        0.26,
+        0.267
+      ]
+    }
+  }
+}

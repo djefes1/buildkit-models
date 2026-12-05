@@ -1,0 +1,37 @@
+{
+  "slug": "cat-scratching-post",
+  "region": "us",
+  "params": {
+    "post_height": 800,
+    "perch": 380
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 3904,
+        "usdz": 11400
+      },
+      "sizeMeters": [
+        0.5,
+        0.892,
+        0.5
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 3904,
+        "usdz": 11400
+      },
+      "sizeMeters": [
+        0.5,
+        0.892,
+        0.5
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "deck-box",
+  "region": "us",
+  "params": {
+    "length": 1200,
+    "height": 620
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 8144,
+        "usdz": 34964
+      },
+      "sizeMeters": [
+        1.2,
+        0.62,
+        0.549
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 8140,
+        "usdz": 34891
+      },
+      "sizeMeters": [
+        1.2,
+        0.62,
+        0.549
+      ]
+    }
+  }
+}

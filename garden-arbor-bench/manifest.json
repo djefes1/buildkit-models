@@ -1,0 +1,36 @@
+{
+  "slug": "garden-arbor-bench",
+  "region": "us",
+  "params": {
+    "length": 2000
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 9688,
+        "usdz": 43914
+      },
+      "sizeMeters": [
+        2,
+        1.8,
+        0.56
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 9684,
+        "usdz": 43823
+      },
+      "sizeMeters": [
+        2,
+        1.8,
+        0.56
+      ]
+    }
+  }
+}

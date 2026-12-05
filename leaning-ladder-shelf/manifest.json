@@ -1,0 +1,38 @@
+{
+  "slug": "leaning-ladder-shelf",
+  "region": "us",
+  "params": {
+    "width": 650,
+    "height": 1800,
+    "shelfCount": 5
+  },
+  "placement": "floor",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 3752,
+        "usdz": 10873
+      },
+      "sizeMeters": [
+        0.65,
+        1.837,
+        0.474
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 3752,
+        "usdz": 10896
+      },
+      "sizeMeters": [
+        0.65,
+        1.837,
+        0.474
+      ]
+    }
+  }
+}

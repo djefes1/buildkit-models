@@ -1,0 +1,37 @@
+{
+  "slug": "farmhouse-table",
+  "region": "us",
+  "params": {
+    "length": 1830,
+    "width": 910
+  },
+  "placement": "floor",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 4524,
+        "usdz": 15857
+      },
+      "sizeMeters": [
+        1.83,
+        0.76,
+        0.91
+      ]
+    },
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 4524,
+        "usdz": 15890
+      },
+      "sizeMeters": [
+        1.83,
+        0.76,
+        0.91
+      ]
+    }
+  }
+}

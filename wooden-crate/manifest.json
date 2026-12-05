@@ -1,0 +1,38 @@
+{
+  "slug": "wooden-crate",
+  "region": "us",
+  "params": {
+    "length": 460,
+    "width": 330,
+    "slats": 3
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 2904,
+        "usdz": 7625
+      },
+      "sizeMeters": [
+        0.46,
+        0.232,
+        0.33
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2904,
+        "usdz": 7609
+      },
+      "sizeMeters": [
+        0.46,
+        0.232,
+        0.33
+      ]
+    }
+  }
+}

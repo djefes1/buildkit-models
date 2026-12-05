@@ -1,0 +1,37 @@
+{
+  "slug": "book-display-ledges",
+  "region": "us",
+  "params": {
+    "length": 900,
+    "ledgeCount": 3
+  },
+  "placement": "wall",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 2580,
+        "usdz": 6175
+      },
+      "sizeMeters": [
+        0.9,
+        0.808,
+        0.108
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 2580,
+        "usdz": 6175
+      },
+      "sizeMeters": [
+        0.9,
+        0.808,
+        0.108
+      ]
+    }
+  }
+}

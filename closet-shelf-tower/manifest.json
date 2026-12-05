@@ -1,0 +1,38 @@
+{
+  "slug": "closet-shelf-tower",
+  "region": "us",
+  "params": {
+    "width": 450,
+    "height": 1800,
+    "shelfCount": 4
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 3092,
+        "usdz": 8139
+      },
+      "sizeMeters": [
+        0.45,
+        1.8,
+        0.35
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 3092,
+        "usdz": 8139
+      },
+      "sizeMeters": [
+        0.45,
+        1.8,
+        0.35
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "giant-tumbling-tower",
+  "region": "us",
+  "params": {
+    "levels": 18
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 7764,
+        "usdz": 32894
+      },
+      "sizeMeters": [
+        1.019,
+        0.684,
+        0.301
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 7764,
+        "usdz": 32829
+      },
+      "sizeMeters": [
+        1.019,
+        0.684,
+        0.301
+      ]
+    }
+  }
+}

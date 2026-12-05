@@ -1,0 +1,36 @@
+{
+  "slug": "picnic-table",
+  "region": "us",
+  "params": {
+    "length": 1800
+  },
+  "placement": "floor",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 4468,
+        "usdz": 13734
+      },
+      "sizeMeters": [
+        1.8,
+        0.789,
+        1.546
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 4472,
+        "usdz": 13784
+      },
+      "sizeMeters": [
+        1.8,
+        0.789,
+        1.546
+      ]
+    }
+  }
+}

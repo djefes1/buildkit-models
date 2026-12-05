@@ -1,0 +1,37 @@
+{
+  "slug": "birdhouse",
+  "region": "us",
+  "params": {
+    "holeHeight": 150,
+    "overhang": 40
+  },
+  "placement": "wall",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 2528,
+        "usdz": 5049
+      },
+      "sizeMeters": [
+        0.18,
+        0.357,
+        0.18
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2528,
+        "usdz": 5038
+      },
+      "sizeMeters": [
+        0.18,
+        0.357,
+        0.18
+      ]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "monitor-riser",
+  "region": "us",
+  "params": {
+    "width": 600,
+    "height": 130,
+    "depth": 240
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 1900,
+        "usdz": 2967
+      },
+      "sizeMeters": [
+        0.6,
+        0.13,
+        0.24
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 1900,
+        "usdz": 2967
+      },
+      "sizeMeters": [
+        0.6,
+        0.13,
+        0.24
+      ]
+    }
+  }
+}

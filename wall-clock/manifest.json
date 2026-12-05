@@ -1,0 +1,36 @@
+{
+  "slug": "wall-clock",
+  "region": "us",
+  "params": {
+    "size": 400
+  },
+  "placement": "wall",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 3596,
+        "usdz": 10627
+      },
+      "sizeMeters": [
+        0.4,
+        0.4,
+        0.037
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 3596,
+        "usdz": 10650
+      },
+      "sizeMeters": [
+        0.4,
+        0.4,
+        0.037
+      ]
+    }
+  }
+}

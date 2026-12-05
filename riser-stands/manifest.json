@@ -1,0 +1,37 @@
+{
+  "slug": "riser-stands",
+  "region": "us",
+  "params": {
+    "length": 300,
+    "height": 200
+  },
+  "placement": "floor",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 4536,
+        "usdz": 15850
+      },
+      "sizeMeters": [
+        0.84,
+        0.2,
+        0.184
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 4536,
+        "usdz": 15883
+      },
+      "sizeMeters": [
+        0.84,
+        0.2,
+        0.184
+      ]
+    }
+  }
+}

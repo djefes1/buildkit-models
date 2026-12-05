@@ -1,0 +1,37 @@
+{
+  "slug": "headboard",
+  "region": "us",
+  "params": {
+    "width": 1640,
+    "boards": 5
+  },
+  "placement": "wall",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2776,
+        "usdz": 7075
+      },
+      "sizeMeters": [
+        1.64,
+        0.777,
+        0.057
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 2776,
+        "usdz": 7090
+      },
+      "sizeMeters": [
+        1.64,
+        0.777,
+        0.057
+      ]
+    }
+  }
+}

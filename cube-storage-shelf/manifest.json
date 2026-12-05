@@ -1,0 +1,38 @@
+{
+  "slug": "cube-storage-shelf",
+  "region": "us",
+  "params": {
+    "columns": 3,
+    "rows": 3,
+    "cube": 330
+  },
+  "placement": "floor",
+  "variants": {
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 2980,
+        "usdz": 8175
+      },
+      "sizeMeters": [
+        1.062,
+        1.062,
+        0.336
+      ]
+    },
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 2980,
+        "usdz": 8175
+      },
+      "sizeMeters": [
+        1.062,
+        1.062,
+        0.336
+      ]
+    }
+  }
+}

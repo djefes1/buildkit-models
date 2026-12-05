@@ -1,0 +1,38 @@
+{
+  "slug": "little-free-library",
+  "region": "us",
+  "params": {
+    "width": 500,
+    "height": 560,
+    "postHeight": 1200
+  },
+  "placement": "floor",
+  "variants": {
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 5640,
+        "usdz": 17550
+      },
+      "sizeMeters": [
+        0.84,
+        2,
+        0.841
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 5636,
+        "usdz": 17486
+      },
+      "sizeMeters": [
+        0.84,
+        2,
+        0.841
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "cookbook-stand",
+  "region": "us",
+  "params": {
+    "width": 380,
+    "height": 300
+  },
+  "placement": "floor",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2408,
+        "usdz": 3995
+      },
+      "sizeMeters": [
+        0.38,
+        0.3,
+        0.22
+      ]
+    },
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 2408,
+        "usdz": 4004
+      },
+      "sizeMeters": [
+        0.38,
+        0.3,
+        0.22
+      ]
+    }
+  }
+}

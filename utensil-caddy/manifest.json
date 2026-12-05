@@ -1,0 +1,36 @@
+{
+  "slug": "utensil-caddy",
+  "region": "us",
+  "params": {
+    "length": 380
+  },
+  "placement": "floor",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2752,
+        "usdz": 6041
+      },
+      "sizeMeters": [
+        0.38,
+        0.203,
+        0.222
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 2752,
+        "usdz": 6055
+      },
+      "sizeMeters": [
+        0.38,
+        0.203,
+        0.222
+      ]
+    }
+  }
+}

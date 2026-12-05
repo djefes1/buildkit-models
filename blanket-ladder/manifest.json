@@ -1,0 +1,38 @@
+{
+  "slug": "blanket-ladder",
+  "region": "us",
+  "params": {
+    "height": 1700,
+    "width": 500,
+    "rungs": 5
+  },
+  "placement": "floor",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2412,
+        "usdz": 5029
+      },
+      "sizeMeters": [
+        0.5,
+        1.7,
+        0.057
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 2412,
+        "usdz": 5040
+      },
+      "sizeMeters": [
+        0.5,
+        1.7,
+        0.057
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "laptop-stand",
+  "region": "us",
+  "params": {
+    "width": 340,
+    "depth": 260
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 2360,
+        "usdz": 3995
+      },
+      "sizeMeters": [
+        0.34,
+        0.106,
+        0.257
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2360,
+        "usdz": 3986
+      },
+      "sizeMeters": [
+        0.34,
+        0.106,
+        0.257
+      ]
+    }
+  }
+}

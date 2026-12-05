@@ -1,0 +1,39 @@
+{
+  "slug": "rolling-tool-cart",
+  "region": "us",
+  "params": {
+    "width": 760,
+    "depth": 460,
+    "height": 900,
+    "caster_h": 95
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 4768,
+        "usdz": 16503
+      },
+      "sizeMeters": [
+        0.76,
+        0.805,
+        0.46
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 4768,
+        "usdz": 16468
+      },
+      "sizeMeters": [
+        0.76,
+        0.805,
+        0.46
+      ]
+    }
+  }
+}

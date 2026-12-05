@@ -1,0 +1,38 @@
+{
+  "slug": "bar-cart",
+  "region": "us",
+  "params": {
+    "length": 800,
+    "depth": 420,
+    "height": 850
+  },
+  "placement": "floor",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 3816,
+        "usdz": 11060
+      },
+      "sizeMeters": [
+        0.8,
+        0.9,
+        0.42
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 3816,
+        "usdz": 11085
+      },
+      "sizeMeters": [
+        0.8,
+        0.9,
+        0.42
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "potting-bench",
+  "region": "us",
+  "params": {
+    "width": 1180,
+    "height": 900
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 4636,
+        "usdz": 16462
+      },
+      "sizeMeters": [
+        1.18,
+        1.339,
+        0.667
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 4636,
+        "usdz": 16425
+      },
+      "sizeMeters": [
+        1.18,
+        1.339,
+        0.667
+      ]
+    }
+  }
+}

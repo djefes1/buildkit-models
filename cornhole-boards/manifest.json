@@ -1,0 +1,36 @@
+{
+  "slug": "cornhole-boards",
+  "region": "us",
+  "params": {
+    "length": 1200
+  },
+  "placement": "floor",
+  "variants": {
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 4156,
+        "usdz": 9796
+      },
+      "sizeMeters": [
+        1.4,
+        0.305,
+        1.213
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 4156,
+        "usdz": 9759
+      },
+      "sizeMeters": [
+        1.4,
+        0.305,
+        1.213
+      ]
+    }
+  }
+}

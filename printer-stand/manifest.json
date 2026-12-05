@@ -1,0 +1,38 @@
+{
+  "slug": "printer-stand",
+  "region": "us",
+  "params": {
+    "width": 550,
+    "height": 660,
+    "depth": 420
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 2336,
+        "usdz": 4501
+      },
+      "sizeMeters": [
+        0.55,
+        0.66,
+        0.42
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 2336,
+        "usdz": 4501
+      },
+      "sizeMeters": [
+        0.55,
+        0.66,
+        0.42
+      ]
+    }
+  }
+}

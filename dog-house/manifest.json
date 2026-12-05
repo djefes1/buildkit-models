@@ -1,0 +1,37 @@
+{
+  "slug": "dog-house",
+  "region": "us",
+  "params": {
+    "width": 900,
+    "depth": 700
+  },
+  "placement": "floor",
+  "variants": {
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 6220,
+        "usdz": 21796
+      },
+      "sizeMeters": [
+        1.02,
+        0.978,
+        0.788
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 6220,
+        "usdz": 21750
+      },
+      "sizeMeters": [
+        1.02,
+        0.978,
+        0.788
+      ]
+    }
+  }
+}

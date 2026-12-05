@@ -1,0 +1,36 @@
+{
+  "slug": "lawn-dice",
+  "region": "us",
+  "params": {
+    "height": 320
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 3108,
+        "usdz": 8053
+      },
+      "sizeMeters": [
+        0.602,
+        0.32,
+        0.178
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 3104,
+        "usdz": 8032
+      },
+      "sizeMeters": [
+        0.602,
+        0.32,
+        0.178
+      ]
+    }
+  }
+}

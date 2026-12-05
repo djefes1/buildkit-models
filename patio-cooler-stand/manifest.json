@@ -1,0 +1,38 @@
+{
+  "slug": "patio-cooler-stand",
+  "region": "us",
+  "params": {
+    "cooler_length": 650,
+    "cooler_width": 380,
+    "cooler_height": 380
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 6172,
+        "usdz": 24453
+      },
+      "sizeMeters": [
+        0.896,
+        0.959,
+        0.641
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 6168,
+        "usdz": 24399
+      },
+      "sizeMeters": [
+        0.896,
+        0.959,
+        0.641
+      ]
+    }
+  }
+}

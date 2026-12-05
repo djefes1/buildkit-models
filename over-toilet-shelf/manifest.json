@@ -1,0 +1,38 @@
+{
+  "slug": "over-toilet-shelf",
+  "region": "us",
+  "params": {
+    "width": 660,
+    "height": 1700,
+    "shelves": 3
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 3676,
+        "usdz": 11316
+      },
+      "sizeMeters": [
+        0.66,
+        1.7,
+        0.26
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 3676,
+        "usdz": 11316
+      },
+      "sizeMeters": [
+        0.66,
+        1.7,
+        0.26
+      ]
+    }
+  }
+}

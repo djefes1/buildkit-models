@@ -1,0 +1,37 @@
+{
+  "slug": "outdoor-bar-table",
+  "region": "us",
+  "params": {
+    "length": 1000,
+    "height": 1050
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 3896,
+        "usdz": 12407
+      },
+      "sizeMeters": [
+        1,
+        1.05,
+        0.432
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 3892,
+        "usdz": 12378
+      },
+      "sizeMeters": [
+        1,
+        1.05,
+        0.432
+      ]
+    }
+  }
+}

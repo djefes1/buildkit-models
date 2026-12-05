@@ -1,0 +1,38 @@
+{
+  "slug": "shoe-rack",
+  "region": "us",
+  "params": {
+    "width": 780,
+    "depth": 300,
+    "tiers": 3
+  },
+  "placement": "floor",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 3828,
+        "usdz": 12696
+      },
+      "sizeMeters": [
+        0.78,
+        0.457,
+        0.3
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 3828,
+        "usdz": 12722
+      },
+      "sizeMeters": [
+        0.78,
+        0.457,
+        0.3
+      ]
+    }
+  }
+}

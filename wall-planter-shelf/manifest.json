@@ -1,0 +1,37 @@
+{
+  "slug": "wall-planter-shelf",
+  "region": "us",
+  "params": {
+    "width": 600,
+    "height": 900
+  },
+  "placement": "wall",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 4652,
+        "usdz": 17097
+      },
+      "sizeMeters": [
+        0.6,
+        0.9,
+        0.184
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 4652,
+        "usdz": 17097
+      },
+      "sizeMeters": [
+        0.6,
+        0.9,
+        0.184
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "charging-station",
+  "region": "us",
+  "params": {
+    "slots": 5,
+    "slotWidth": 30
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 2372,
+        "usdz": 5579
+      },
+      "sizeMeters": [
+        0.222,
+        0.112,
+        0.22
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 2372,
+        "usdz": 5579
+      },
+      "sizeMeters": [
+        0.222,
+        0.112,
+        0.22
+      ]
+    }
+  }
+}

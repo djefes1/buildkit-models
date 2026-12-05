@@ -1,0 +1,37 @@
+{
+  "slug": "mug-rack",
+  "region": "us",
+  "params": {
+    "width": 600,
+    "rows": 2
+  },
+  "placement": "wall",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2660,
+        "usdz": 5521
+      },
+      "sizeMeters": [
+        0.6,
+        0.388,
+        0.14
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 2660,
+        "usdz": 5534
+      },
+      "sizeMeters": [
+        0.6,
+        0.388,
+        0.14
+      ]
+    }
+  }
+}

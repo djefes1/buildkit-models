@@ -1,0 +1,38 @@
+{
+  "slug": "bike-floor-stand",
+  "region": "us",
+  "params": {
+    "bikes": 3,
+    "spacing": 350,
+    "height": 400
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 3140,
+        "usdz": 9722
+      },
+      "sizeMeters": [
+        1.05,
+        0.4,
+        0.45
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 3140,
+        "usdz": 9722
+      },
+      "sizeMeters": [
+        1.05,
+        0.4,
+        0.45
+      ]
+    }
+  }
+}

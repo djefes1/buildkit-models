@@ -1,0 +1,37 @@
+{
+  "slug": "tiered-plant-stand",
+  "region": "us",
+  "params": {
+    "width": 800,
+    "height": 810
+  },
+  "placement": "floor",
+  "variants": {
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 4004,
+        "usdz": 13484
+      },
+      "sizeMeters": [
+        0.8,
+        0.81,
+        0.617
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 4004,
+        "usdz": 13457
+      },
+      "sizeMeters": [
+        0.8,
+        0.81,
+        0.617
+      ]
+    }
+  }
+}

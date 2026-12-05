@@ -1,0 +1,36 @@
+{
+  "slug": "bottle-opener-board",
+  "region": "us",
+  "params": {
+    "height": 450
+  },
+  "placement": "wall",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2260,
+        "usdz": 4117
+      },
+      "sizeMeters": [
+        0.14,
+        0.45,
+        0.108
+      ]
+    },
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 2260,
+        "usdz": 4126
+      },
+      "sizeMeters": [
+        0.14,
+        0.45,
+        0.108
+      ]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "simple-desk",
+  "region": "us",
+  "params": {
+    "width": 1100,
+    "depth": 550,
+    "height": 750
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 3140,
+        "usdz": 8108
+      },
+      "sizeMeters": [
+        1.1,
+        0.75,
+        0.55
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 3140,
+        "usdz": 8108
+      },
+      "sizeMeters": [
+        1.1,
+        0.75,
+        0.55
+      ]
+    }
+  }
+}

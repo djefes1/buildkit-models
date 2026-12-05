@@ -1,0 +1,37 @@
+{
+  "slug": "sandbox",
+  "region": "us",
+  "params": {
+    "side": 1200,
+    "courses": 3
+  },
+  "placement": "floor",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 4096,
+        "usdz": 12051
+      },
+      "sizeMeters": [
+        1.2,
+        0.286,
+        1.2
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 4096,
+        "usdz": 12077
+      },
+      "sizeMeters": [
+        1.2,
+        0.286,
+        1.2
+      ]
+    }
+  }
+}

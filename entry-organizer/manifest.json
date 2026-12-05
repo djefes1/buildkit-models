@@ -1,0 +1,37 @@
+{
+  "slug": "entry-organizer",
+  "region": "us",
+  "params": {
+    "width": 500,
+    "height": 450
+  },
+  "placement": "wall",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2912,
+        "usdz": 6101
+      },
+      "sizeMeters": [
+        0.5,
+        0.45,
+        0.101
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 2912,
+        "usdz": 6116
+      },
+      "sizeMeters": [
+        0.5,
+        0.45,
+        0.101
+      ]
+    }
+  }
+}

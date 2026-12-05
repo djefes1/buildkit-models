@@ -1,0 +1,38 @@
+{
+  "slug": "wall-cubby-shelf",
+  "region": "us",
+  "params": {
+    "columns": 3,
+    "rows": 3,
+    "cube": 250
+  },
+  "placement": "wall",
+  "variants": {
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 3316,
+        "usdz": 9223
+      },
+      "sizeMeters": [
+        0.822,
+        0.822,
+        0.22
+      ]
+    },
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 3316,
+        "usdz": 9223
+      },
+      "sizeMeters": [
+        0.822,
+        0.822,
+        0.22
+      ]
+    }
+  }
+}

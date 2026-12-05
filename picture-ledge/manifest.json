@@ -1,0 +1,36 @@
+{
+  "slug": "picture-ledge",
+  "region": "us",
+  "params": {
+    "length": 900
+  },
+  "placement": "wall",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2064,
+        "usdz": 3022
+      },
+      "sizeMeters": [
+        0.9,
+        0.108,
+        0.108
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 2064,
+        "usdz": 3029
+      },
+      "sizeMeters": [
+        0.9,
+        0.108,
+        0.108
+      ]
+    }
+  }
+}

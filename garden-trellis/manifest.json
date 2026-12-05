@@ -1,0 +1,37 @@
+{
+  "slug": "garden-trellis",
+  "region": "us",
+  "params": {
+    "width": 900,
+    "height": 1500
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 3524,
+        "usdz": 10256
+      },
+      "sizeMeters": [
+        0.9,
+        2,
+        0.146
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 3520,
+        "usdz": 10231
+      },
+      "sizeMeters": [
+        0.9,
+        2,
+        0.146
+      ]
+    }
+  }
+}

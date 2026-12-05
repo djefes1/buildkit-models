@@ -1,0 +1,38 @@
+{
+  "slug": "raised-bed-trellis",
+  "region": "us",
+  "params": {
+    "length": 1170,
+    "width": 600,
+    "height": 1800
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 4636,
+        "usdz": 15050
+      },
+      "sizeMeters": [
+        1.17,
+        1.8,
+        0.6
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 4632,
+        "usdz": 15014
+      },
+      "sizeMeters": [
+        1.17,
+        1.8,
+        0.6
+      ]
+    }
+  }
+}

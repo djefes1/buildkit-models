@@ -1,0 +1,37 @@
+{
+  "slug": "window-box",
+  "region": "us",
+  "params": {
+    "length": 900,
+    "depth": 200
+  },
+  "placement": "wall",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 3996,
+        "usdz": 12817
+      },
+      "sizeMeters": [
+        0.9,
+        0.248,
+        0.238
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 3996,
+        "usdz": 12844
+      },
+      "sizeMeters": [
+        0.9,
+        0.248,
+        0.238
+      ]
+    }
+  }
+}

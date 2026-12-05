@@ -1,0 +1,38 @@
+{
+  "slug": "kitchen-cart",
+  "region": "us",
+  "params": {
+    "width": 760,
+    "depth": 460,
+    "height": 900
+  },
+  "placement": "floor",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 5940,
+        "usdz": 22396
+      },
+      "sizeMeters": [
+        0.76,
+        0.805,
+        0.46
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 5940,
+        "usdz": 22444
+      },
+      "sizeMeters": [
+        0.76,
+        0.805,
+        0.46
+      ]
+    }
+  }
+}

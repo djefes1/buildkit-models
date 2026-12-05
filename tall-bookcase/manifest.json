@@ -1,0 +1,38 @@
+{
+  "slug": "tall-bookcase",
+  "region": "us",
+  "params": {
+    "width": 800,
+    "height": 1800,
+    "shelfCount": 4
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 3084,
+        "usdz": 8048
+      },
+      "sizeMeters": [
+        0.8,
+        1.8,
+        0.29
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 3084,
+        "usdz": 8048
+      },
+      "sizeMeters": [
+        0.8,
+        1.8,
+        0.29
+      ]
+    }
+  }
+}

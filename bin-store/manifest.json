@@ -1,0 +1,37 @@
+{
+  "slug": "bin-store",
+  "region": "us",
+  "params": {
+    "bins": 2,
+    "height": 1250
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 9832,
+        "usdz": 42955
+      },
+      "sizeMeters": [
+        1.507,
+        1.25,
+        0.855
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 9828,
+        "usdz": 42867
+      },
+      "sizeMeters": [
+        1.507,
+        1.25,
+        0.855
+      ]
+    }
+  }
+}

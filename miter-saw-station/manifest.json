@@ -1,0 +1,38 @@
+{
+  "slug": "miter-saw-station",
+  "region": "us",
+  "params": {
+    "length": 2000,
+    "bayWidth": 600,
+    "drop": 100
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 4200,
+        "usdz": 14891
+      },
+      "sizeMeters": [
+        2,
+        0.91,
+        0.59
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 4200,
+        "usdz": 14861
+      },
+      "sizeMeters": [
+        2,
+        0.91,
+        0.59
+      ]
+    }
+  }
+}

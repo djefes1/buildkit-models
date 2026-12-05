@@ -1,0 +1,38 @@
+{
+  "slug": "drill-charging-station",
+  "region": "us",
+  "params": {
+    "slots": 4,
+    "height": 560,
+    "depth": 300
+  },
+  "placement": "wall",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 2772,
+        "usdz": 6211
+      },
+      "sizeMeters": [
+        0.596,
+        0.56,
+        0.3
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2772,
+        "usdz": 6197
+      },
+      "sizeMeters": [
+        0.596,
+        0.56,
+        0.3
+      ]
+    }
+  }
+}

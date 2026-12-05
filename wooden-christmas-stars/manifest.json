@@ -1,0 +1,36 @@
+{
+  "slug": "wooden-christmas-stars",
+  "region": "us",
+  "params": {
+    "size": 720
+  },
+  "placement": "wall",
+  "variants": {
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 6148,
+        "usdz": 17096
+      },
+      "sizeMeters": [
+        0.72,
+        0.691,
+        0.038
+      ]
+    },
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 6148,
+        "usdz": 17064
+      },
+      "sizeMeters": [
+        0.72,
+        0.691,
+        0.038
+      ]
+    }
+  }
+}

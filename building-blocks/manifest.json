@@ -1,0 +1,36 @@
+{
+  "slug": "building-blocks",
+  "region": "us",
+  "params": {
+    "sets": 3
+  },
+  "placement": "floor",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 7544,
+        "usdz": 30146
+      },
+      "sizeMeters": [
+        0.564,
+        0.166,
+        0.311
+      ]
+    },
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 7544,
+        "usdz": 30207
+      },
+      "sizeMeters": [
+        0.564,
+        0.166,
+        0.311
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "picture-frame",
+  "region": "us",
+  "params": {
+    "pic_w": 300,
+    "pic_h": 400
+  },
+  "placement": "wall",
+  "variants": {
+    "oiled": {
+      "glb": "oiled.glb",
+      "usdz": "oiled.usdz",
+      "bytes": {
+        "glb": 2272,
+        "usdz": 4074
+      },
+      "sizeMeters": [
+        0.356,
+        0.456,
+        0.025
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 2272,
+        "usdz": 4083
+      },
+      "sizeMeters": [
+        0.356,
+        0.456,
+        0.025
+      ]
+    }
+  }
+}

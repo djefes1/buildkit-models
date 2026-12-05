@@ -1,0 +1,38 @@
+{
+  "slug": "dog-crate-table",
+  "region": "us",
+  "params": {
+    "length": 820,
+    "width": 560,
+    "height": 680
+  },
+  "placement": "floor",
+  "variants": {
+    "natural": {
+      "glb": "natural.glb",
+      "usdz": "natural.usdz",
+      "bytes": {
+        "glb": 6428,
+        "usdz": 25378
+      },
+      "sizeMeters": [
+        0.82,
+        0.68,
+        0.56
+      ]
+    },
+    "white": {
+      "glb": "white.glb",
+      "usdz": "white.usdz",
+      "bytes": {
+        "glb": 6428,
+        "usdz": 25378
+      },
+      "sizeMeters": [
+        0.82,
+        0.68,
+        0.56
+      ]
+    }
+  }
+}
