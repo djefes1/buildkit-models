@@ -12,12 +12,12 @@
       "glb": "white.glb",
       "usdz": "white.usdz",
       "bytes": {
-        "glb": 5640,
-        "usdz": 17550
+        "glb": 13884,
+        "usdz": 22732
       },
       "sizeMeters": [
         0.84,
-        2,
+        1.975,
         0.841
       ]
     },
@@ -25,12 +25,12 @@
       "glb": "oiled.glb",
       "usdz": "oiled.usdz",
       "bytes": {
-        "glb": 5636,
-        "usdz": 17486
+        "glb": 13880,
+        "usdz": 22668
       },
       "sizeMeters": [
         0.84,
-        2,
+        1.975,
         0.841
       ]
     }

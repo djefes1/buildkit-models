@@ -4,7 +4,9 @@
   "params": {
     "length": 1200,
     "depth": 600,
-    "height": 900
+    "height": 900,
+    "overhang": 0,
+    "caster_h": 95
   },
   "placement": "floor",
   "variants": {
@@ -12,8 +14,8 @@
       "glb": "natural.glb",
       "usdz": "natural.usdz",
       "bytes": {
-        "glb": 3072,
-        "usdz": 8649
+        "glb": 3244,
+        "usdz": 9668
       },
       "sizeMeters": [
         1.2,
@@ -25,8 +27,8 @@
       "glb": "oiled.glb",
       "usdz": "oiled.usdz",
       "bytes": {
-        "glb": 3072,
-        "usdz": 8631
+        "glb": 3244,
+        "usdz": 9648
       },
       "sizeMeters": [
         1.2,
